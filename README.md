@@ -48,8 +48,9 @@ Display the original grayscale image and all the thresholded images using Matplo
 ## Program
 
 ```python
-# Developed By: SHRIVARSHAN P G
-# Register No: 212225240146
+# Exp-8 - THRESHOLDING
+### Designed By : Shrivarshan P G
+### Register No : 212225240146
 
 # Load the necessary packages
 import numpy as np
